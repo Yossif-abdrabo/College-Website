@@ -1,0 +1,26 @@
+{
+  "title": "Faculty Administration",
+  "description": "Meet the dedicated leaders guiding our faculty towards excellence.",
+  "administrators": [
+    {
+      "name": "Dr. Waleed Elsheshtawy",
+      "position": "Dean",
+      "image": "https://i.postimg.cc/Rh5sDzDv/797273663-29465935016327684-650150239775056170-n-modified.png"
+    },
+    {
+      "name": "Dr. Sayed badr ",
+      "position": "Vice Dean for Education and Student Affairs",
+      "image": "https://i.postimg.cc/Hspw45km/Screenshot-2026-11-10-210839-circle.png"
+    },
+    {
+      "name": "Dr. Mohamed Marei",
+      "position": "Vice Dean for Postgraduate Studies",
+      "image": "./img/admin3.jpg"
+    },
+    {
+      "name": "Dr. Khaled Abdel Salam",
+      "position": "Vice Dean for Community Service",
+      "image": "https://i.postimg.cc/26jgxYgf/admin1-modified.png"
+    }
+  ]
+}

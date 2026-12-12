@@ -1,0 +1,28 @@
+{
+  "title": "Contact Us",
+  "description": "Get in touch with the Faculty of Information Technology.",
+  "buttonLabel": "Contact Us Now",
+  "buttonHref": "#contact-form",
+  "form": {
+    "fields": [
+      { "name": "name", "placeholder": "Name", "type": "text", "maxLength": 100 },
+      { "name": "email", "placeholder": "Email", "type": "email", "maxLength": 254 },
+      { "name": "subject", "placeholder": "Subject", "type": "text", "maxLength": 150 },
+      { "name": "message", "placeholder": "Message", "type": "textarea", "maxLength": 2000 }
+    ],
+    "submitLabel": "Send Message",
+    "sendingLabel": "Sending...",
+    "successMessage": "Thanks! Your message has been sent.",
+    "errorMessage": "Unable to connect to the server. Please try again."
+  },
+  "details": [
+    { "icon": "fa-map-marker", "text": "[Al-Motamayez District in 6th of October, Egypt]" },
+    { "icon": "fa-phone", "text": "[01X-XXXXXXXX]" },
+    { "icon": "fa-envelope", "text": "[must@gamil.com]" },
+    { "icon": "fa-clock-o", "text": "Sat-Thu: 8:00 AM - 4:00 PM" }
+  ],
+  "map": {
+    "title": "Our Location",
+    "embedUrl": "https://www.google.com/maps?q=Misr+University+for+Science+and+Technology&output=embed"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Gallery",
+  "description": "Explore the vibrant life of our faculty through these images.",
+  "images": [
+    "./img/course01.jpg",
+    "./img/course02.jpg",
+    "https://imgs.search.brave.com/3lZLN8ndoCSCgXc2V2PWn87LN68SN5enfnnN3v8CFos/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZWR1b3BpbmlvbnMu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDE4LzA5L01pc3It/VW5pdmVyc2l0eS1m/b3ItU2NpZW5jZS1U/ZWNobm9sb2d5X2Nh/bXB1cy02MTB4NDEy/LmpwZw",
+    "https://imgs.search.brave.com/bUh98tiUtvk5Wr9I6c1JhC56b9PVFshzFhc3pqGpLBE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/a29sZXlhdC5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMTcv/MTEvU2NyZWVuLVNo/b3QtMjAxNy0xMS0y/NS1hdC0xMS41NS4x/MC1QTS0xMjA4eDgw/MC5qcGc",
+    "./img/course05.jpg",
+    "./img/course07.jpg",
+    "./img/course08.jpg"
+  ]
+}

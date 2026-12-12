@@ -1,0 +1,39 @@
+{
+  "title": "Academic Programs",
+  "description": "Our faculty offers comprehensive undergraduate and postgraduate programs designed to meet industry demands and foster technological innovation.",
+  "buttonLabel": "Explore All Programs",
+  "buttonHref": "#",
+  "programs": [
+    {
+      "level": "Undergraduate Programs",
+      "items": [
+        {
+          "name": "B.Sc. in Computer Science",
+          "description": "Comprehensive program covering programming, algorithms, database systems, and software engineering principles."
+        },
+        {
+          "name": "B.Sc. in Information Systems",
+          "description": "Focus on integrating IT solutions with business processes, including systems analysis and design."
+        },
+        {
+          "name": "B.Sc. in Artificial Intelligence",
+          "description": "Foundations of machine learning, natural language processing, computer vision, and intelligent systems."
+        }
+      ]
+    },
+    {
+      "level": "Postgraduate Programs",
+      "items": [
+        {
+          "name": "Masters Degree (MSc or MS)",
+          "description": "Takes one to two years. It covers advanced theory, software design, and a final project or thesis."
+        },
+        
+        {
+          "name": "Postgraduate Diplomas",
+          "description": "Shorter study paths. They focus on practical tools like business computing or data analysis"
+        }
+      ]
+    }
+  ]
+}

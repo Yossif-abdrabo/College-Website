@@ -1,0 +1,25 @@
+{
+  "logo": "./img/Logo.webp",
+  "logoAlt": "Faculty of Science and Technology Logo",
+  "title": "Faculty of Science and Technology",
+  "subtitle": "University of Maser",
+  "links": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About Us", "href": "#about" },
+    { "label": "Departments", "href": "#departments" },
+    { "label": "Academic Programs", "href": "#programs" },
+    { "label": "Administration", "href": "#administration" },
+    { "label": "News & Events", "href": "#news" },
+    { "label": "Student Services", "href": "#services" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Contact Us", "href": "#contact" }
+  ],
+  "socialLinks": [
+    { "name": "facebook", "icon": "fa-facebook", "href": "#home" },
+    { "name": "twitter", "icon": "fa-twitter", "href": "#home" },
+    { "name": "instagram", "icon": "fa-instagram", "href": "#home" },
+    { "name": "linkedin", "icon": "fa-linkedin", "href": "#home" },
+    { "name": "youtube", "icon": "fa-youtube", "href": "#home" }
+  ],
+  "copyright": "Copyright 2026. All Rights Reserved. | Faculty of Science and Technology, University of Maser"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "About Faculty of Science and Technology",
+  "description": "Established in 2010, the Faculty of Science and Technology at University of Maser is dedicated to excellence in education, research, and innovation.",
+  "image": "./img/about.png",
+  "imageAlt": "Faculty of Science and Technology - University of Maser",
+  "features": [
+    {
+      "icon": "fa-university",
+      "title": "Our Vision",
+      "description": [
+        "To become a leading center of excellence in science and technology education, recognized nationally and internationally for innovative research and graduate success."
+      ]
+    },
+    {
+      "icon": "fa-lightbulb-o",
+      "title": "Our Mission",
+      "description": [
+        "To provide high-quality academic programs that equip students with theoretical knowledge and practical skills, fostering innovation and entrepreneurship in science and technology fields."
+      ]
+    },
+    {
+      "icon": "fa-graduation-cap",
+      "title": "Our Objectives",
+      "description": [
+        "Deliver internationally recognized undergraduate and postgraduate programs",
+        "Conduct impactful research addressing local and global challenges",
+        "Strengthen industry partnerships for enhanced student learning",
+        "Promote community engagement through science and technology outreach programs"
+      ]
+    }
+  ]
+}

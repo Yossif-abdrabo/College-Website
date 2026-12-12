@@ -1,0 +1,34 @@
+[
+  {
+    "id": "73644693-a021-4e55-95aa-7ead4872a3be",
+    "name": "yossif",
+    "email": "yossif@gmail.com",
+    "subject": "test",
+    "message": "hello from the frontend",
+    "createdAt": "2026-11-09T18:09:29.832Z"
+  },
+  {
+    "id": "2d824c35-bd2e-40c7-85f6-7e497662391e",
+    "name": "yossif",
+    "email": "yossif@gmail.com",
+    "subject": "hello",
+    "message": "hello from the website frontend",
+    "createdAt": "2026-11-09T18:26:58.820Z"
+  },
+  {
+    "id": "9072db9f-6b0f-4fab-b6d6-98e154b7baac",
+    "name": "ahmed",
+    "email": "ahmed@gmail.com",
+    "subject": "test",
+    "message": "hello world",
+    "createdAt": "2026-11-09T18:30:50.324Z"
+  },
+  {
+    "id": "78e9968d-4826-4e4c-aa78-08acc5e79764",
+    "name": "yossif",
+    "email": "yossif@gmail.com",
+    "subject": "test",
+    "message": "hello 3 after test",
+    "createdAt": "2026-11-09T18:34:44.647Z"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "logo": "./img/Misr_University_for_Science___Technology_idpblEQnXI_0.svg",
+  "logoAlt": "Faculty of Information Technology Logo",
+  "toggleLabel": "Toggle navigation",
+  "links": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Departments", "href": "#departments" },
+    { "label": "Programs", "href": "#programs" },
+    { "label": "Administration", "href": "#administration" },
+    { "label": "News & Events", "href": "#news" },
+    { "label": "Student Services", "href": "#services" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Contact", "href": "#contact" }
+  ]
+}

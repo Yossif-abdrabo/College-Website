@@ -1,0 +1,26 @@
+{
+  "title": "News & Events",
+  "description": "Stay updated with the latest achievements and events from our Faculty of Science and Technology.",
+  "buttonLabel": "Read More News",
+  "buttonHref": "#home",
+  "items": [
+    {
+      "title": "International Conference on Computing, AI, and Digital Transformation (ITAF 2026)",
+      "image": "https://scontent.fcai30-1.fna.fbcdn.net/v/t39.30808-6/799972023_29465934406327745_558327008532865565_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x900&ctp=s1600x900&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=LZYXek3qP74Q7kNvwHa5yxc&_nc_oc=Adpr-lUMB-t7Yqjv9Bw_s0hs4B5kq3VZSICm2hPGNkIfvmr1bPHhWQTaxBO7h3iLFJM&_nc_zt=23&_nc_ht=scontent.fcai30-1.fna&_nc_gid=ZVZeZHl35vGk3Xe_8wrCrw&_nc_ss=7b2a8&oh=00_AQQBIdEQb8O-CRNzO3Ec95GcAy_G9JXnjG2huyiNMY46WA&oe=6AEFA31D",
+      "date": "September 22, 2026",
+      "description": "Academics, application developers, and IT executives gathered to discuss synergizing AI, computing, and interdisciplinary IoT innovations."
+    },
+    {
+      "title": "Team Manetho Wins ICT Competition Online Popularity Award",
+      "image": "https://scontent.fcai30-1.fna.fbcdn.net/v/t39.30808-6/890237689_30131833469737832_6191239810008022967_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s2048x1152&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Pk8a0n2lxCMQ7kNvwGdKwRl&_nc_oc=AdqNoGU0YGQDY4qrSH1W2fbM3lBP8Cbm4FOGrvUNuuWAHvdbAr9rsAz7zJHdbUkmtm8&_nc_zt=23&_nc_ht=scontent.fcai30-1.fna&_nc_gid=vi5Ulg7ec4_EqLlTuICFQg&_nc_ss=7b2a8&oh=00_AQQ9p5zUZUGsFAsmvVoEkOpSetJKkMgc75Ia3cjUzu8BLw&oe=6AF92474",
+      "date": "June 9, 2026",
+      "description": "Team Manetho from Misr University for Science and Technology won the Online Popularity Award at the global Huawei ICT Competition, standing out for their creativity and teamwork."
+    },
+    {
+      "title": "Intangible Cultural Heritage Moving Forward: Opportunities and Challenges",
+      "image": "https://i.postimg.cc/QxFh3NF6/834013537-10175286530875244-550957271672828357-n.jpg",
+      "date": "October 14, 2026",
+      "description": "MUST hosted Day 2 of the UNESCO Intangible Cultural Heritage conference, exploring the intersection of cultural preservation, artificial intelligence, and digital transformation."
+    }
+  ]
+}

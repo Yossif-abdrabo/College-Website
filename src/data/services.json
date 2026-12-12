@@ -1,0 +1,31 @@
+{
+  "title": "Student Services",
+  "description": "We provide comprehensive support services to enhance your academic journey.",
+  "services": [
+    {
+      "icon": "fa-calendar",
+      "title": "Academic Schedule",
+      "description": "Access the latest academic calendar and important dates."
+    },
+    {
+      "icon": "fa-calendar",
+      "title": "Exam Schedule",
+      "description": "View exam timetables and registration information."
+    },
+    {
+      "icon": "fa-graduation-cap",
+      "title": "Student Results",
+      "description": "Check your grades and academic progress online."
+    },
+    {
+      "icon": "fa-users",
+      "title": "Student Activities",
+      "description": "Get involved in clubs, sports, and extracurricular programs."
+    },
+    {
+      "icon": "fa-database",
+      "title": "Learning Management System",
+      "description": "Access course materials, submit assignments, and participate in discussions."
+    }
+  ]
+}

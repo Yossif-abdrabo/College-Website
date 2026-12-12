@@ -1,0 +1,10 @@
+{
+  "backgroundImage": "./img/home-background.jpg",
+  "logo": "./img/logo.png",
+  "logoAlt": "Faculty of Science and Technology Logo",
+  "title": "Misr University for Science and Technology",
+  "subtitle": "Faculty of Information Technology",
+  "description": "Empowering future leaders in science and technology through innovative education and research.",
+  "buttonLabel": "Explore Departments",
+  "buttonHref": "#departments"
+}

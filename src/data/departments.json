@@ -1,0 +1,21 @@
+{
+  "title": "Academic Departments",
+  "description": "Our faculty offers diverse departments to match your interests and career goals.",
+  "departments": [
+    {
+      "name": "Computer Science",
+      "icon": "fa-desktop",
+      "description": "Study of algorithms, computation, and information processing."
+    },
+    {
+      "name": "Information Systems",
+      "icon": "fa-database",
+      "description": "Focus on managing information technology in organizations."
+    },
+    {
+      "name": "Artificial Intelligence",
+      "icon": "fa-cogs",
+      "description": "Exploration of intelligent machines and machine learning."
+    }
+  ]
+}
